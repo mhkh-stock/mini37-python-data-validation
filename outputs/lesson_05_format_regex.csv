@@ -1,0 +1,6 @@
+lesson,expectation,severity,expected,evaluated_rows,unexpected_count,result,failing_source_rows,detail
+5,expect_order_id_to_match_regex,critical,matches ^ORD-\d{5}$,204,2,fail,44;45,
+5,expect_customer_id_to_match_regex,critical,matches ^CUST-\d{3}$,204,0,pass,,
+5,expect_customer_email_to_match_regex,warning,matches ^[^@\s]+@[^@\s]+\.[^@\s]+$,204,3,fail,41;42;43,
+5,expect_delivery_postcode_to_match_regex,warning,matches ^\d{5}$,204,2,fail,46;47,
+5,expect_email_to_match_regex,warning,matches ^[^@\s]+@[^@\s]+\.[^@\s]+$,60,0,pass,,

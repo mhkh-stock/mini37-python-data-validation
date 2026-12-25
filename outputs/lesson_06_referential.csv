@@ -1,0 +1,3 @@
+lesson,expectation,severity,expected,evaluated_rows,unexpected_count,result,failing_source_rows,detail
+6,expect_customer_id_to_exist_in_customers,critical,every customer_id exists in customers,204,5,fail,51;52;53;54;55,
+6,expect_customer_id_reference_coverage_at_least_80pct,warning,>= 80% of reference keys appear,60,0,pass,,59/60 keys used (98.33%)

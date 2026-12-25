@@ -1,0 +1,15 @@
+{
+  "expectations_total": 46,
+  "expectations_passed": 24,
+  "expectations_failed": 22,
+  "expectation_pass_rate_pct": 52.17,
+  "critical_total": 37,
+  "critical_failed": 18,
+  "warning_total": 9,
+  "warning_failed": 4,
+  "suite_success": false,
+  "orders_evaluated": 204,
+  "quarantined_rows": 52,
+  "clean_rows": 152,
+  "failing_row_instances": 52
+}

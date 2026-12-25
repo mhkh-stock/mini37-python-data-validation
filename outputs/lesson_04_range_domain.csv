@@ -1,0 +1,10 @@
+lesson,expectation,severity,expected,evaluated_rows,unexpected_count,result,failing_source_rows,detail
+4,expect_quantity_to_be_between_1_and_20,critical,1 <= quantity <= 20,204,3,fail,31;32;33,
+4,expect_discount_pct_to_be_between_0_and_50,critical,0 <= discount_pct <= 50,204,1,fail,34,
+4,expect_unit_price_pkr_to_be_positive,critical,unit_price_pkr > 0,204,1,fail,35,
+4,expect_channel_to_be_in_set,critical,"one of: mobile_app, store, web",204,1,fail,36,
+4,expect_status_to_be_in_set,critical,"one of: cancelled, delivered, pending, shipped",204,1,fail,37,
+4,expect_payment_method_to_be_in_set,critical,"one of: bank_transfer, card, cash",204,1,fail,38,
+4,expect_segment_to_be_in_set,critical,"one of: household, office, restaurant, student",60,0,pass,,
+4,expect_city_to_be_in_set,critical,"one of: Faisalabad, Islamabad, Karachi, Lahore, Multan, Peshawar, Quetta, Rawalpindi",60,0,pass,,
+4,expect_loyalty_points_to_be_between_0_and_100000,critical,0 <= loyalty_points <= 100000,60,0,pass,,

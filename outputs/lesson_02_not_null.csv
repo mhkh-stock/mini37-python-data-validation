@@ -1,0 +1,13 @@
+lesson,expectation,severity,expected,evaluated_rows,unexpected_count,result,failing_source_rows,detail
+2,expect_order_id_to_not_be_null,critical,no null/blank values,204,0,pass,,
+2,expect_customer_id_to_not_be_null,critical,no null/blank values,204,2,fail,21;22,
+2,expect_order_date_to_not_be_null,critical,no null/blank values,204,2,fail,23;24,
+2,expect_channel_to_not_be_null,critical,no null/blank values,204,0,pass,,
+2,expect_status_to_not_be_null,critical,no null/blank values,204,0,pass,,
+2,expect_quantity_to_not_be_null,critical,no null/blank values,204,0,pass,,
+2,expect_unit_price_pkr_to_not_be_null,critical,no null/blank values,204,0,pass,,
+2,expect_discount_pct_to_not_be_null,critical,no null/blank values,204,0,pass,,
+2,expect_total_pkr_to_not_be_null,critical,no null/blank values,204,2,fail,25;26,
+2,expect_payment_method_to_not_be_null,critical,no null/blank values,204,0,pass,,
+2,expect_customer_email_to_not_be_null,critical,no null/blank values,204,0,pass,,
+2,expect_delivery_postcode_to_not_be_null,critical,no null/blank values,204,0,pass,,

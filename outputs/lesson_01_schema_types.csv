@@ -1,0 +1,8 @@
+lesson,expectation,severity,expected,evaluated_rows,unexpected_count,result,failing_source_rows,detail
+1,expect_table_columns_to_match_ordered_list,critical,"order_id,customer_id,order_date,channel,status,quantity,unit_price_pkr,discount_pct,total_pkr,payment_method,customer_email,delivery_postcode,delivery_date",0,0,pass,,"actual columns: order_id,customer_id,order_date,channel,status,quantity,unit_price_pkr,discount_pct,total_pkr,payment_method,customer_email,delivery_postcode,delivery_date"
+1,expect_quantity_to_be_integer,critical,every non-null value parses as an integer,204,2,fail,11;12,
+1,expect_unit_price_pkr_to_be_numeric,critical,every non-null value parses as a number,204,2,fail,13;14,
+1,expect_discount_pct_to_be_numeric,critical,every non-null value parses as a number,204,2,fail,15;16,
+1,expect_total_pkr_to_be_numeric,critical,every non-null value parses as a number,204,0,pass,,
+1,expect_order_date_to_be_iso_dates,critical,every non-null value is an ISO date (YYYY-MM-DD),204,0,pass,,
+1,expect_delivery_date_to_be_iso_dates,critical,every non-null value is an ISO date (YYYY-MM-DD),204,0,pass,,

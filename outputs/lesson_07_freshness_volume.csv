@@ -1,0 +1,6 @@
+lesson,expectation,severity,expected,evaluated_rows,unexpected_count,result,failing_source_rows,detail
+7,expect_order_date_to_not_be_stale,warning,order_date >= 2026-09-22,204,4,fail,61;62;63;64,
+7,expect_order_date_to_not_be_in_future,warning,order_date <= 2026-12-21,204,2,fail,65;66,
+7,expect_order_date_max_to_be_recent,warning,newest in-window order_date within 7 days of 2026-12-21,204,0,pass,,"newest in-window date: 2026-12-20, overall max: 2027-03-15"
+7,expect_table_row_count_to_be_between,warning,150 <= row count <= 300,204,0,pass,,actual row count: 204
+7,expect_daily_volume_to_not_exceed_15,warning,at most 15 rows per order_date,204,0,pass,,peak 7 rows on 2026-11-20

@@ -1,0 +1,121 @@
+{
+  "headline": {
+    "business": "Indigo Basket (fictional, SAMPLE)",
+    "orders": 204,
+    "customers": 60,
+    "expectations_total": 46,
+    "expectations_passed": 24,
+    "expectations_failed": 22,
+    "expectation_pass_rate_pct": 52.17,
+    "critical_failed": 18,
+    "critical_total": 37,
+    "warning_failed": 4,
+    "warning_total": 9,
+    "suite_success": false,
+    "quarantined_rows": 52,
+    "clean_rows": 152,
+    "failing_row_instances": 52,
+    "defects_by_lesson": {
+      "1": 6,
+      "2": 6,
+      "3": 4,
+      "4": 8,
+      "5": 7,
+      "6": 5,
+      "7": 6,
+      "8": 10
+    },
+    "lessons": 10
+  },
+  "suite": {
+    "expectations_total": 46,
+    "expectations_passed": 24,
+    "expectations_failed": 22,
+    "expectation_pass_rate_pct": 52.17,
+    "critical_total": 37,
+    "critical_failed": 18,
+    "warning_total": 9,
+    "warning_failed": 4,
+    "suite_success": false,
+    "orders_evaluated": 204,
+    "quarantined_rows": 52,
+    "clean_rows": 152,
+    "failing_row_instances": 52
+  },
+  "lessons": {
+    "lesson_01_schema_types": {
+      "title": "Schema & type expectations",
+      "concept": "exact column list; integer/numeric/ISO-date parse checks",
+      "expectations": 7,
+      "passed": 4,
+      "failing_rows": 6
+    },
+    "lesson_02_not_null": {
+      "title": "Not-null & completeness",
+      "concept": "every required column present on every row",
+      "expectations": 12,
+      "passed": 9,
+      "failing_rows": 6
+    },
+    "lesson_03_uniqueness": {
+      "title": "Uniqueness & primary keys",
+      "concept": "duplicate occurrences beyond the first are unexpected",
+      "expectations": 3,
+      "passed": 2,
+      "failing_rows": 4
+    },
+    "lesson_04_range_domain": {
+      "title": "Range & accepted values",
+      "concept": "between / positive / in-set domain checks",
+      "expectations": 9,
+      "passed": 3,
+      "failing_rows": 8
+    },
+    "lesson_05_format_regex": {
+      "title": "Regex & format checks",
+      "concept": "anchored patterns for IDs, email and postcode",
+      "expectations": 5,
+      "passed": 2,
+      "failing_rows": 7
+    },
+    "lesson_06_referential": {
+      "title": "Referential integrity",
+      "concept": "every order customer exists; reference coverage warning",
+      "expectations": 2,
+      "passed": 1,
+      "failing_rows": 5
+    },
+    "lesson_07_freshness_volume": {
+      "title": "Freshness & volume anomalies",
+      "concept": "stale/future dates, recency, row-count and daily-volume bounds",
+      "expectations": 5,
+      "passed": 3,
+      "failing_rows": 6
+    },
+    "lesson_08_cross_column": {
+      "title": "Cross-column business rules",
+      "concept": "money formula, date ordering, status-implies-date",
+      "expectations": 3,
+      "passed": 0,
+      "failing_rows": 10
+    },
+    "lesson_09_suite_checkpoint": {
+      "title": "Expectation suite & checkpoint runner",
+      "concept": "run all expectations once; quarantine failing rows with reasons",
+      "expectations": 46,
+      "passed": 24,
+      "failing_rows": 52
+    },
+    "lesson_10_validation_report": {
+      "title": "Validation report & data docs",
+      "concept": "Markdown + HTML report generated from the checkpoint run",
+      "expectations": 46,
+      "passed": 24,
+      "failing_rows": 52
+    }
+  },
+  "raw_row_counts": {
+    "orders_SAMPLE.csv": 204,
+    "customers_SAMPLE.csv": 60
+  }
+}

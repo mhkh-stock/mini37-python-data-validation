@@ -1,0 +1,4 @@
+# rebuilt by src/build.py from the raw SAMPLE data
+data/indigo_basket_validation_SAMPLE.db
+__pycache__/
+*.pyc

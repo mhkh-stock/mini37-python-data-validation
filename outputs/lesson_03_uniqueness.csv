@@ -1,0 +1,4 @@
+lesson,expectation,severity,expected,evaluated_rows,unexpected_count,result,failing_source_rows,detail
+3,expect_order_id_to_be_unique,critical,no duplicate values (keep first occurrence),204,4,fail,201;202;203;204,"4 duplicated value(s); 8 rows involved, first occurrence kept"
+3,expect_customer_id_to_be_unique,critical,no duplicate values (keep first occurrence),60,0,pass,,"0 duplicated value(s); 0 rows involved, first occurrence kept"
+3,expect_email_to_be_unique,critical,no duplicate values (keep first occurrence),60,0,pass,,"0 duplicated value(s); 0 rows involved, first occurrence kept"

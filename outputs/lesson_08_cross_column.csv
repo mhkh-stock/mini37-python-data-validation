@@ -1,0 +1,4 @@
+lesson,expectation,severity,expected,evaluated_rows,unexpected_count,result,failing_source_rows,detail
+8,expect_total_pkr_to_equal_qty_x_price_x_discount,critical,total_pkr = quantity * unit_price_pkr * (1 - discount_pct/100),204,5,fail,71;72;73;74;75,
+8,expect_delivery_date_on_or_after_order_date,critical,delivery_date >= order_date when present,204,3,fail,81;84;85,
+8,expect_delivered_orders_to_have_delivery_date,critical,status=delivered implies delivery_date present,204,2,fail,87;93,

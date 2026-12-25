@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Indigo Basket — Validation Report (SAMPLE)</title>
+<style>
+body{font-family:system-ui,Arial,sans-serif;margin:2rem;color:#1c2430}
+table{border-collapse:collapse;margin:1rem 0;width:100%}
+th,td{border:1px solid #c9d2dd;padding:.4rem .6rem;text-align:left;font-size:.92rem}
+tr.fail td{background:#fdecec} tr.pass td{background:#eef7ee}
+code{font-size:.85rem}
+</style></head><body>
+<h1>Indigo Basket — Validation Report (SAMPLE data)</h1>
+<p>Great-Expectations-style framework built from scratch in pure Python;
+the Great Expectations library is not used. Fictional SAMPLE data with
+planted defects, so a failing suite is the expected demonstration.</p>
+<ul>
+<li>Orders evaluated: <b>204</b>
+(customers: 60)</li>
+<li>Expectations passed: <b>24/
+46</b>
+(52.17%)</li>
+<li>Critical failed: <b>18/
+37</b>; warnings failed:
+4/9</li>
+<li>Suite success (all critical pass):
+<b>false</b></li>
+<li>Quarantined rows: <b>52</b>;
+clean rows: <b>152</b></li>
+</ul>
+<h2>Expectations</h2>
+<table><tr><th>Lesson</th><th>Expectation</th><th>Severity</th>
+<th>Expected</th><th>Unexpected</th><th>Result</th></tr>
+<tr class='pass'><td>1</td><td><code>expect_table_columns_to_match_ordered_list</code></td><td>critical</td><td>order_id,customer_id,order_date,channel,status,quantity,unit_price_pkr,discount_pct,total_pkr,payment_method,customer_email,delivery_postcode,delivery_date</td><td>0</td><td>pass</td></tr>
+<tr class='fail'><td>1</td><td><code>expect_quantity_to_be_integer</code></td><td>critical</td><td>every non-null value parses as an integer</td><td>2</td><td>FAIL</td></tr>
+<tr class='fail'><td>1</td><td><code>expect_unit_price_pkr_to_be_numeric</code></td><td>critical</td><td>every non-null value parses as a number</td><td>2</td><td>FAIL</td></tr>
+<tr class='fail'><td>1</td><td><code>expect_discount_pct_to_be_numeric</code></td><td>critical</td><td>every non-null value parses as a number</td><td>2</td><td>FAIL</td></tr>
+<tr class='pass'><td>1</td><td><code>expect_total_pkr_to_be_numeric</code></td><td>critical</td><td>every non-null value parses as a number</td><td>0</td><td>pass</td></tr>
+<tr class='pass'><td>1</td><td><code>expect_order_date_to_be_iso_dates</code></td><td>critical</td><td>every non-null value is an ISO date (YYYY-MM-DD)</td><td>0</td><td>pass</td></tr>
+<tr class='pass'><td>1</td><td><code>expect_delivery_date_to_be_iso_dates</code></td><td>critical</td><td>every non-null value is an ISO date (YYYY-MM-DD)</td><td>0</td><td>pass</td></tr>
+<tr class='pass'><td>2</td><td><code>expect_order_id_to_not_be_null</code></td><td>critical</td><td>no null/blank values</td><td>0</td><td>pass</td></tr>
+<tr class='fail'><td>2</td><td><code>expect_customer_id_to_not_be_null</code></td><td>critical</td><td>no null/blank values</td><td>2</td><td>FAIL</td></tr>
+<tr class='fail'><td>2</td><td><code>expect_order_date_to_not_be_null</code></td><td>critical</td><td>no null/blank values</td><td>2</td><td>FAIL</td></tr>
+<tr class='pass'><td>2</td><td><code>expect_channel_to_not_be_null</code></td><td>critical</td><td>no null/blank values</td><td>0</td><td>pass</td></tr>
+<tr class='pass'><td>2</td><td><code>expect_status_to_not_be_null</code></td><td>critical</td><td>no null/blank values</td><td>0</td><td>pass</td></tr>
+<tr class='pass'><td>2</td><td><code>expect_quantity_to_not_be_null</code></td><td>critical</td><td>no null/blank values</td><td>0</td><td>pass</td></tr>
+<tr class='pass'><td>2</td><td><code>expect_unit_price_pkr_to_not_be_null</code></td><td>critical</td><td>no null/blank values</td><td>0</td><td>pass</td></tr>
+<tr class='pass'><td>2</td><td><code>expect_discount_pct_to_not_be_null</code></td><td>critical</td><td>no null/blank values</td><td>0</td><td>pass</td></tr>
+<tr class='fail'><td>2</td><td><code>expect_total_pkr_to_not_be_null</code></td><td>critical</td><td>no null/blank values</td><td>2</td><td>FAIL</td></tr>
+<tr class='pass'><td>2</td><td><code>expect_payment_method_to_not_be_null</code></td><td>critical</td><td>no null/blank values</td><td>0</td><td>pass</td></tr>
+<tr class='pass'><td>2</td><td><code>expect_customer_email_to_not_be_null</code></td><td>critical</td><td>no null/blank values</td><td>0</td><td>pass</td></tr>
+<tr class='pass'><td>2</td><td><code>expect_delivery_postcode_to_not_be_null</code></td><td>critical</td><td>no null/blank values</td><td>0</td><td>pass</td></tr>
+<tr class='fail'><td>3</td><td><code>expect_order_id_to_be_unique</code></td><td>critical</td><td>no duplicate values (keep first occurrence)</td><td>4</td><td>FAIL</td></tr>
+<tr class='pass'><td>3</td><td><code>expect_customer_id_to_be_unique</code></td><td>critical</td><td>no duplicate values (keep first occurrence)</td><td>0</td><td>pass</td></tr>
+<tr class='pass'><td>3</td><td><code>expect_email_to_be_unique</code></td><td>critical</td><td>no duplicate values (keep first occurrence)</td><td>0</td><td>pass</td></tr>
+<tr class='fail'><td>4</td><td><code>expect_quantity_to_be_between_1_and_20</code></td><td>critical</td><td>1 &lt;= quantity &lt;= 20</td><td>3</td><td>FAIL</td></tr>
+<tr class='fail'><td>4</td><td><code>expect_discount_pct_to_be_between_0_and_50</code></td><td>critical</td><td>0 &lt;= discount_pct &lt;= 50</td><td>1</td><td>FAIL</td></tr>
+<tr class='fail'><td>4</td><td><code>expect_unit_price_pkr_to_be_positive</code></td><td>critical</td><td>unit_price_pkr &gt; 0</td><td>1</td><td>FAIL</td></tr>
+<tr class='fail'><td>4</td><td><code>expect_channel_to_be_in_set</code></td><td>critical</td><td>one of: mobile_app, store, web</td><td>1</td><td>FAIL</td></tr>
+<tr class='fail'><td>4</td><td><code>expect_status_to_be_in_set</code></td><td>critical</td><td>one of: cancelled, delivered, pending, shipped</td><td>1</td><td>FAIL</td></tr>
+<tr class='fail'><td>4</td><td><code>expect_payment_method_to_be_in_set</code></td><td>critical</td><td>one of: bank_transfer, card, cash</td><td>1</td><td>FAIL</td></tr>
+<tr class='pass'><td>4</td><td><code>expect_segment_to_be_in_set</code></td><td>critical</td><td>one of: household, office, restaurant, student</td><td>0</td><td>pass</td></tr>
+<tr class='pass'><td>4</td><td><code>expect_city_to_be_in_set</code></td><td>critical</td><td>one of: Faisalabad, Islamabad, Karachi, Lahore, Multan, Peshawar, Quetta, Rawalpindi</td><td>0</td><td>pass</td></tr>
+<tr class='pass'><td>4</td><td><code>expect_loyalty_points_to_be_between_0_and_100000</code></td><td>critical</td><td>0 &lt;= loyalty_points &lt;= 100000</td><td>0</td><td>pass</td></tr>
+<tr class='fail'><td>5</td><td><code>expect_order_id_to_match_regex</code></td><td>critical</td><td>matches ^ORD-\d{5}$</td><td>2</td><td>FAIL</td></tr>
+<tr class='pass'><td>5</td><td><code>expect_customer_id_to_match_regex</code></td><td>critical</td><td>matches ^CUST-\d{3}$</td><td>0</td><td>pass</td></tr>
+<tr class='fail'><td>5</td><td><code>expect_customer_email_to_match_regex</code></td><td>warning</td><td>matches ^[^@\s]+@[^@\s]+\.[^@\s]+$</td><td>3</td><td>FAIL</td></tr>
+<tr class='fail'><td>5</td><td><code>expect_delivery_postcode_to_match_regex</code></td><td>warning</td><td>matches ^\d{5}$</td><td>2</td><td>FAIL</td></tr>
+<tr class='pass'><td>5</td><td><code>expect_email_to_match_regex</code></td><td>warning</td><td>matches ^[^@\s]+@[^@\s]+\.[^@\s]+$</td><td>0</td><td>pass</td></tr>
+<tr class='fail'><td>6</td><td><code>expect_customer_id_to_exist_in_customers</code></td><td>critical</td><td>every customer_id exists in customers</td><td>5</td><td>FAIL</td></tr>
+<tr class='pass'><td>6</td><td><code>expect_customer_id_reference_coverage_at_least_80pct</code></td><td>warning</td><td>&gt;= 80% of reference keys appear</td><td>0</td><td>pass</td></tr>
+<tr class='fail'><td>7</td><td><code>expect_order_date_to_not_be_stale</code></td><td>warning</td><td>order_date &gt;= 2026-09-22</td><td>4</td><td>FAIL</td></tr>
+<tr class='fail'><td>7</td><td><code>expect_order_date_to_not_be_in_future</code></td><td>warning</td><td>order_date &lt;= 2026-12-21</td><td>2</td><td>FAIL</td></tr>
+<tr class='pass'><td>7</td><td><code>expect_order_date_max_to_be_recent</code></td><td>warning</td><td>newest in-window order_date within 7 days of 2026-12-21</td><td>0</td><td>pass</td></tr>
+<tr class='pass'><td>7</td><td><code>expect_table_row_count_to_be_between</code></td><td>warning</td><td>150 &lt;= row count &lt;= 300</td><td>0</td><td>pass</td></tr>
+<tr class='pass'><td>7</td><td><code>expect_daily_volume_to_not_exceed_15</code></td><td>warning</td><td>at most 15 rows per order_date</td><td>0</td><td>pass</td></tr>
+<tr class='fail'><td>8</td><td><code>expect_total_pkr_to_equal_qty_x_price_x_discount</code></td><td>critical</td><td>total_pkr = quantity * unit_price_pkr * (1 - discount_pct/100)</td><td>5</td><td>FAIL</td></tr>
+<tr class='fail'><td>8</td><td><code>expect_delivery_date_on_or_after_order_date</code></td><td>critical</td><td>delivery_date &gt;= order_date when present</td><td>3</td><td>FAIL</td></tr>
+<tr class='fail'><td>8</td><td><code>expect_delivered_orders_to_have_delivery_date</code></td><td>critical</td><td>status=delivered implies delivery_date present</td><td>2</td><td>FAIL</td></tr></table>
+<h2>Quarantine</h2>
+<table><tr><th>Source row</th><th>Order</th><th>Severity</th>
+<th>Reasons</th></tr>
+<tr><td>11</td><td>ORD-10011</td><td>critical</td><td>expect_quantity_to_be_integer</td></tr>
+<tr><td>12</td><td>ORD-10012</td><td>critical</td><td>expect_quantity_to_be_integer</td></tr>
+<tr><td>13</td><td>ORD-10013</td><td>critical</td><td>expect_unit_price_pkr_to_be_numeric</td></tr>
+<tr><td>14</td><td>ORD-10014</td><td>critical</td><td>expect_unit_price_pkr_to_be_numeric</td></tr>
+<tr><td>15</td><td>ORD-10015</td><td>critical</td><td>expect_discount_pct_to_be_numeric</td></tr>
+<tr><td>16</td><td>ORD-10016</td><td>critical</td><td>expect_discount_pct_to_be_numeric</td></tr>
+<tr><td>21</td><td>ORD-10021</td><td>critical</td><td>expect_customer_id_to_not_be_null</td></tr>
+<tr><td>22</td><td>ORD-10022</td><td>critical</td><td>expect_customer_id_to_not_be_null</td></tr>
+<tr><td>23</td><td>ORD-10023</td><td>critical</td><td>expect_order_date_to_not_be_null</td></tr>
+<tr><td>24</td><td>ORD-10024</td><td>critical</td><td>expect_order_date_to_not_be_null</td></tr>
+<tr><td>25</td><td>ORD-10025</td><td>critical</td><td>expect_total_pkr_to_not_be_null</td></tr>
+<tr><td>26</td><td>ORD-10026</td><td>critical</td><td>expect_total_pkr_to_not_be_null</td></tr>
+<tr><td>31</td><td>ORD-10031</td><td>critical</td><td>expect_quantity_to_be_between_1_and_20</td></tr>
+<tr><td>32</td><td>ORD-10032</td><td>critical</td><td>expect_quantity_to_be_between_1_and_20</td></tr>
+<tr><td>33</td><td>ORD-10033</td><td>critical</td><td>expect_quantity_to_be_between_1_and_20</td></tr>
+<tr><td>34</td><td>ORD-10034</td><td>critical</td><td>expect_discount_pct_to_be_between_0_and_50</td></tr>
+<tr><td>35</td><td>ORD-10035</td><td>critical</td><td>expect_unit_price_pkr_to_be_positive</td></tr>
+<tr><td>36</td><td>ORD-10036</td><td>critical</td><td>expect_channel_to_be_in_set</td></tr>
+<tr><td>37</td><td>ORD-10037</td><td>critical</td><td>expect_status_to_be_in_set</td></tr>
+<tr><td>38</td><td>ORD-10038</td><td>critical</td><td>expect_payment_method_to_be_in_set</td></tr>
+<tr><td>41</td><td>ORD-10041</td><td>warning</td><td>expect_customer_email_to_match_regex</td></tr>
+<tr><td>42</td><td>ORD-10042</td><td>warning</td><td>expect_customer_email_to_match_regex</td></tr>
+<tr><td>43</td><td>ORD-10043</td><td>warning</td><td>expect_customer_email_to_match_regex</td></tr>
+<tr><td>44</td><td>ORD123</td><td>critical</td><td>expect_order_id_to_match_regex</td></tr>
+<tr><td>45</td><td>ord-10045</td><td>critical</td><td>expect_order_id_to_match_regex</td></tr>
+<tr><td>46</td><td>ORD-10046</td><td>warning</td><td>expect_delivery_postcode_to_match_regex</td></tr>
+<tr><td>47</td><td>ORD-10047</td><td>warning</td><td>expect_delivery_postcode_to_match_regex</td></tr>
+<tr><td>51</td><td>ORD-10051</td><td>critical</td><td>expect_customer_id_to_exist_in_customers</td></tr>
+<tr><td>52</td><td>ORD-10052</td><td>critical</td><td>expect_customer_id_to_exist_in_customers</td></tr>
+<tr><td>53</td><td>ORD-10053</td><td>critical</td><td>expect_customer_id_to_exist_in_customers</td></tr>
+<tr><td>54</td><td>ORD-10054</td><td>critical</td><td>expect_customer_id_to_exist_in_customers</td></tr>
+<tr><td>55</td><td>ORD-10055</td><td>critical</td><td>expect_customer_id_to_exist_in_customers</td></tr>
+<tr><td>61</td><td>ORD-10061</td><td>warning</td><td>expect_order_date_to_not_be_stale</td></tr>
+<tr><td>62</td><td>ORD-10062</td><td>warning</td><td>expect_order_date_to_not_be_stale</td></tr>
+<tr><td>63</td><td>ORD-10063</td><td>warning</td><td>expect_order_date_to_not_be_stale</td></tr>
+<tr><td>64</td><td>ORD-10064</td><td>warning</td><td>expect_order_date_to_not_be_stale</td></tr>
+<tr><td>65</td><td>ORD-10065</td><td>warning</td><td>expect_order_date_to_not_be_in_future</td></tr>
+<tr><td>66</td><td>ORD-10066</td><td>warning</td><td>expect_order_date_to_not_be_in_future</td></tr>
+<tr><td>71</td><td>ORD-10071</td><td>critical</td><td>expect_total_pkr_to_equal_qty_x_price_x_discount</td></tr>
+<tr><td>72</td><td>ORD-10072</td><td>critical</td><td>expect_total_pkr_to_equal_qty_x_price_x_discount</td></tr>
+<tr><td>73</td><td>ORD-10073</td><td>critical</td><td>expect_total_pkr_to_equal_qty_x_price_x_discount</td></tr>
+<tr><td>74</td><td>ORD-10074</td><td>critical</td><td>expect_total_pkr_to_equal_qty_x_price_x_discount</td></tr>
+<tr><td>75</td><td>ORD-10075</td><td>critical</td><td>expect_total_pkr_to_equal_qty_x_price_x_discount</td></tr>
+<tr><td>81</td><td>ORD-10081</td><td>critical</td><td>expect_delivery_date_on_or_after_order_date</td></tr>
+<tr><td>84</td><td>ORD-10084</td><td>critical</td><td>expect_delivery_date_on_or_after_order_date</td></tr>
+<tr><td>85</td><td>ORD-10085</td><td>critical</td><td>expect_delivery_date_on_or_after_order_date</td></tr>
+<tr><td>87</td><td>ORD-10087</td><td>critical</td><td>expect_delivered_orders_to_have_delivery_date</td></tr>
+<tr><td>93</td><td>ORD-10093</td><td>critical</td><td>expect_delivered_orders_to_have_delivery_date</td></tr>
+<tr><td>201</td><td>ORD-10001</td><td>critical</td><td>expect_order_id_to_be_unique</td></tr>
+<tr><td>202</td><td>ORD-10002</td><td>critical</td><td>expect_order_id_to_be_unique</td></tr>
+<tr><td>203</td><td>ORD-10003</td><td>critical</td><td>expect_order_id_to_be_unique</td></tr>
+<tr><td>204</td><td>ORD-10004</td><td>critical</td><td>expect_order_id_to_be_unique</td></tr></table>
+</body></html>
