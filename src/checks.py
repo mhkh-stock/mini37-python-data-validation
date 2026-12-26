@@ -348,14 +348,20 @@ for chart in ("chart_defects_by_lesson.png",
     check(width >= 800 and height >= 400, f"{chart} dimensions {width}x{height}")
 
 db = ROOT / "data" / "indigo_basket_validation_SAMPLE.db"
-con = sqlite3.connect(db)
-check(con.execute("SELECT COUNT(*) FROM expectation_results").fetchone()[0] == 46,
-      "DB expectation rows")
-check(con.execute("SELECT COUNT(*) FROM quarantine").fetchone()[0] == 52,
-      "DB quarantine rows")
-check(con.execute("SELECT SUM(unexpected_count) FROM expectation_results")
-      .fetchone()[0] == 52, "DB unexpected total")
-con.close()
+if not db.exists():
+    # Do not sqlite3.connect() a missing path: that creates an empty
+    # file and then crashes on the first query. Fail cleanly instead.
+    check(False, "DB missing — run `python3 src/build.py` first "
+                 "(see README How to run), then re-run checks")
+else:
+    con = sqlite3.connect(db)
+    check(con.execute("SELECT COUNT(*) FROM expectation_results").fetchone()[0] == 46,
+          "DB expectation rows")
+    check(con.execute("SELECT COUNT(*) FROM quarantine").fetchone()[0] == 52,
+          "DB quarantine rows")
+    check(con.execute("SELECT SUM(unexpected_count) FROM expectation_results")
+          .fetchone()[0] == 52, "DB unexpected total")
+    con.close()
 
 licence = (ROOT / "LICENSE").read_bytes()
 check(len(licence) == 270, f"LICENSE bytes {len(licence)} != 270")
